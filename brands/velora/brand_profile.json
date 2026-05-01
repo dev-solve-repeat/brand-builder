@@ -1,0 +1,161 @@
+{
+  "tagline": "Simplify Your Financial Life",
+  "positioning_statement": "For freelancers and small business owners who struggle with financial management, Velora is the financial tool that simplifies and streamlines financial tracking and payment because it is easy to use and provides real-time insights.",
+  "brand": {
+    "description": "Velora is a financial tool brand that helps freelancers and small business owners simplify and manage their financial lives.",
+    "niche": "financial management, accounting, freelance, small business",
+    "founding_story": "Velora was founded by a group of entrepreneurs who struggled with financial management in their own freelance and small business ventures. They created Velora to provide a simple and accessible financial tool that could help others like them. The brand is driven by a mission to empower freelancers and small business owners to take control of their financial lives.",
+    "target_audience": {
+      "age_range": "25-45",
+      "gender_split": "50% female, 50% male",
+      "location": "United States primary, Canada/UK/Europe/Gulf secondary",
+      "lifestyle": "busy entrepreneurs",
+      "income_level": "$50,000-$200,000/year",
+      "pain_points": [
+        "financial management",
+        "time tracking",
+        "payment tracking"
+      ],
+      "aspirations": [
+        "financial stability",
+        "business growth",
+        "work-life balance"
+      ]
+    },
+    "brand_voice": {
+      "tone": "friendly, approachable, professional",
+      "personality": [
+        "helpful",
+        "resourceful",
+        "expert",
+        " empathetic"
+      ],
+      "writing_style": "Write in a clear and concise manner, using simple language and avoiding jargon.",
+      "words_to_use": [
+        "finance",
+        "management",
+        "simple",
+        "streamline",
+        "growth"
+      ],
+      "words_to_avoid": [
+        "complicated",
+        "boring",
+        "technical"
+      ]
+    },
+    "visual_identity": {
+      "primary_color": "#3498db",
+      "secondary_colors": [
+        "#f1c40f",
+        "#2ecc71",
+        "#9b59b6"
+      ],
+      "font_primary": "Open Sans Bold",
+      "font_secondary": "Open Sans Regular",
+      "visual_style": "clean and modern"
+    },
+    "markets": {
+      "primary": "US",
+      "secondary": [
+        "Canada",
+        "UK",
+        "Europe",
+        "Gulf"
+      ],
+      "content_language": "English",
+      "posting_strategy": {
+        "us_canada": "EST timezone base",
+        "europe": "+5h offset posts for peak UK/EU times",
+        "gulf": "+9h offset \u2014 US morning posts hit Gulf evening"
+      }
+    },
+    "slug": "velora",
+    "name": "Velora"
+  },
+  "products": [
+    {
+      "id": "prod-001",
+      "name": "Freelancer Invoice and Payment Tracker",
+      "type": "digital",
+      "price": 6.0,
+      "description": "A simple and easy-to-use invoice and payment tracking tool for freelancers.",
+      "key_benefits": [
+        "simplified invoicing",
+        "streamlined payment tracking",
+        "real-time insights"
+      ],
+      "unique_selling_points": [
+        "easy to use",
+        "affordable"
+      ],
+      "link": "https://velora.com/freelancer-invoice-and-payment-tracker"
+    }
+  ],
+  "platforms": {
+    "instagram": {
+      "active": true,
+      "handle": "@velora"
+    },
+    "youtube": {
+      "active": true,
+      "handle": "@velora"
+    },
+    "twitter_x": {
+      "active": true,
+      "handle": "@velora"
+    },
+    "pinterest": {
+      "active": true,
+      "handle": "velora"
+    },
+    "reddit": {
+      "active": true,
+      "subreddits": [
+        "r/freelance",
+        "r/smallbusiness",
+        "r/personalfinance"
+      ]
+    }
+  },
+  "competitors": [
+    "@freshbooks",
+    "@waveapps",
+    "@quickbooks"
+  ],
+  "content_pillars": [
+    "Educational content on financial management and accounting for freelancers and small business owners",
+    "Entertaining content on entrepreneurship and small business ownership",
+    "Inspirational content on financial stability and growth",
+    "Social proof content featuring customer testimonials and success stories",
+    "Promotional content for Velora products and services"
+  ],
+  "hashtag_sets": {
+    "primary": [
+      "#financialmanagement",
+      "#freelance",
+      "#smallbusiness"
+    ],
+    "secondary": [
+      "#accounting",
+      "#entrepreneurship",
+      "#productivity"
+    ],
+    "broad": [
+      "#finance",
+      "#business",
+      "#marketing"
+    ]
+  },
+  "milestones": {
+    "month_1": {
+      "followers_target": 5000,
+      "revenue_target": 1000
+    },
+    "month_6": {
+      "followers_target": 100000,
+      "revenue_target": 15000
+    },
+    "reinvestment_rule": "After $1000: invest $500. Each additional $1000: invest $250."
+  }
+}
